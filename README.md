@@ -10,9 +10,20 @@ O Look Points é um macro para PC desenvolvido para automatizar tarefas diárias
 - Opção de ver se o seu edge já completou a missão dos 30 minutos.
 - Você mesmo pode definir o tempo para ele realizar a tarefa.
 
-💻 Como instalar?
+## 📥 Como instalar e configurar
 
-Para instalar, baixe o EXE embaixo, abrindo o exe, terá uma opção chamada selecione uma pasta, essa pasta terá os seus diferentes perfis da microsoft rewards, para criar um atalho no chrome ou brave basta conectar com sua conta, e procurar por Transmitir, salvar e compartilhar, e crie os atalhos de cada conta, envie esses atalhos para a pasta É RECOMENDADO que utilize o atalho que vá direto ao rewards.bing.com.
-E pronto, basta clicar em iniciar farm.
+1. **Baixe o arquivo `.exe`** disponibilizado abaixo e execute-o.
 
-LOOK POINTS | Menos trabalho manual, mais praticidade.
+2. Ao abrir o programa, você encontrará a opção **"Selecione uma pasta"**. Escolha uma pasta onde ficarão armazenados os atalhos dos seus diferentes perfis do Microsoft Rewards.
+
+3. **Criando os atalhos:** abra o Chrome ou Brave, conecte-se à conta Microsoft desejada e acesse o Microsoft Rewards. (Outros navegadores podem funcionar)
+
+4. No navegador, vá até **Transmitir, salvar e compartilhar** e selecione a opção de criar um atalho. Repita o processo para cada conta que deseja configurar.
+
+5. Mova todos os atalhos criados para a pasta selecionada anteriormente no programa.
+
+   **⚠️ RECOMENDAÇÃO:** utilize atalhos que direcionem diretamente para `https://rewards.bing.com/dashboard`, facilitando a abertura de cada perfil no local correto.
+
+6. Com tudo configurado, abra o programa, clique em **Iniciar Farm** e pronto! O macro começará a executar as tarefas configuradas.
+
+Look Points | Menos trabalho manual, mais praticidade.
